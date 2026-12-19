@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monoconv-lab"
+version = "0.1.0"
+description = "Toy-scale simulation of weighted monophonic-convex optimization on chordal graphs (arXiv:2612.22162)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["monoconv_lab"]
